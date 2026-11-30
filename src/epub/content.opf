@@ -99,9 +99,10 @@
 		<link href="https://id.loc.gov/authorities/names/no2009168663.html" refines="#translator-2" rel="schema:sameAs"/>
 		<meta property="role" refines="#translator-2" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#translator-2" scheme="marc:relators">trl</meta>
-		<dc:contributor id="translator-3">L. A. Magnus</dc:contributor>
-		<meta property="file-as" refines="#translator-3">Magnus, L. A.</meta>
+		<dc:contributor id="translator-3">Leonard A. Magnus</dc:contributor>
+		<meta property="file-as" refines="#translator-3">Magnus, Leonard A.</meta>
 		<link href="https://en.wikipedia.org/wiki/Leonard_Arthur_Magnus" refines="#translator-3" rel="schema:sameAs"/>
+		<link href="https://id.loc.gov/authorities/names/no2006046631.html" refines="#translator-3" rel="schema:sameAs"/>
 		<meta property="role" refines="#translator-3" scheme="marc:relators">trl</meta>
 		<dc:contributor id="translator-4">K. Walter</dc:contributor>
 		<meta property="file-as" refines="#translator-4">Walter, K.</meta>
